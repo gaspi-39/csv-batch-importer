@@ -1,0 +1,7 @@
+externalId,type,payload
+ext-1,user,payload-one
+ext-2,order,payload-two
+ext-3,product,payload-three
+ext-4,user,payload-four
+ext-5,order,payload-five
+,user,payload-invalid
